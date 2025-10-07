@@ -1,7 +1,7 @@
 "use client"
 
 import { useTheme } from "next-themes"
-import { ArrowRight } from "lucide-react" // ArrowRight icon add kora holo
+import { ArrowRight } from "lucide-react" 
 
 import { Button } from "@/components/ui/button"
 import {
@@ -14,37 +14,28 @@ import {
 } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
-import { Textarea } from "@/components/ui/textarea" // Message field er jonno Textarea add kora holo
+import { Textarea } from "@/components/ui/textarea" 
 import {
     Select,
     SelectContent,
     SelectItem,
     SelectTrigger,
     SelectValue,
-} from "@/components/ui/select" // Select field er jonno Select component add kora holo
+} from "@/components/ui/select" 
 import { MagicCard } from "../ui/magic-card"
 
 
 export function ContuctRightCard() {
   const { theme } = useTheme()
 
-  // Prothom form er style anujayi design classes adjust kora holo
-  // W-full, max-w-sm/md/lg adjust korte hobe jodi apnar form er size change korte hoy
+ 
   return (
     <Card className="w-full border-none p-0 shadow-none">
       <MagicCard
         gradientColor={theme === "dark" ? "#262626" : "#D9D9D955"}
         className="p-0"
       >
-        {/* Header content change kora holo Contact Form er moto korar jonno */}
-        {/* <CardHeader className="p-8 pb-0">
-          <CardTitle className="text-3xl font-bold">Send a Message</CardTitle>
-          <CardDescription>
-            I'm happy to chat about projects, jobs, or any general questions.
-          </CardDescription>
-        </CardHeader> */}
-
-        {/* Padding and spacing adjust kora holo prothom form er anurudhhe */}
+        
         <CardContent className="p-8 space-y-6">
           <form className="flex flex-col space-y-6">
             

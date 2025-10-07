@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
+import Footer from "@/components/Footer/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,7 +33,12 @@ export default function RootLayout({ children }) {
           disableTransitionOnChange
         >
           {children}
+
+          {/* Footer section */}
+          <Footer></Footer>
+          
         </ThemeProvider>
+         
       </body>
     </html>
   );
