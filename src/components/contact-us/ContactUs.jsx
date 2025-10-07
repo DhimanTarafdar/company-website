@@ -1,6 +1,7 @@
 import React from 'react'
-import { ContuctLeftCard } from './cards/ContuctLeftCard'
-import { ContuctRightCard } from './cards/ContuctRightCard'
+import { ContactLeftCard } from '../cards/ContactLeftCard'
+import { ContactRightCard } from '../cards/ContactRightCard'
+
 
 export default function ContactUs() {
     return (
@@ -9,11 +10,11 @@ export default function ContactUs() {
 
             <div className="w-full lg:w-1/2">
 
-                <ContuctLeftCard />j
+                <ContactLeftCard />
             </div>
 
             <div className="w-full lg:w-1/2">
-                <ContuctRightCard />
+                <ContactRightCard />
             </div>
         </div>
     )
