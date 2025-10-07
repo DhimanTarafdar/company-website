@@ -1,21 +1,16 @@
-import { MagicCardDemo } from "@/components/cards/DemoCard";
-import { ThemeModeToggle } from "@/components/ModeToggle";
-import { Button } from "@/components/ui/button";
+
+import HeroSection from "@/components/home/HeroSection";
 
 
 export default function Home() {
   return (
     // dark:bg-black
-    <div className="">
-      <h1 className="text-3xl font-bold text-center">
-        hello world!
-      </h1>
-      <div className="flex flex-row justify-center">
-        <Button>Join Us</Button>
-        <ThemeModeToggle></ThemeModeToggle>
-        <MagicCardDemo></MagicCardDemo>
-      
+    <div className="mt-28">
+      {/* hero section */}
+      <div className="mb-40">
+        <HeroSection></HeroSection>
       </div>
+
     </div>
   );
 }

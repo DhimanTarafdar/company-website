@@ -1,7 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
-import Footer from "@/components/Footer/Footer";
+import Navbar from "@/components/navbar/Navbar";
+import Footer from "@/components/footer/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,10 +21,10 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-      // suppressHydrationWarning
+    // suppressHydrationWarning
     <html lang="en" >
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased `}
       >
         {/* next js theme wrapper for light and dark mode */}
         <ThemeProvider
@@ -32,13 +33,21 @@ export default function RootLayout({ children }) {
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          {/* header section */}
+          <header className="absolute w-full">
+            <Navbar></Navbar>
+          </header>
 
-          {/* Footer section */}
-          <Footer></Footer>
-          
+          {/* main section */}
+          <main className="min-h-[100vh]">
+            {children}
+          </main>
+
+          {/* footer section */}
+          <footer>
+            <Footer></Footer>
+          </footer>
         </ThemeProvider>
-         
       </body>
     </html>
   );
