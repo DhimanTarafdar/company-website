@@ -1,5 +1,7 @@
 
 import HeroSection from "@/components/home/HeroSection";
+import ReviewMarqueeSection from "@/components/home/ReviewMarqueeSection";
+
 
 
 export default function Home() {
@@ -9,6 +11,10 @@ export default function Home() {
       {/* hero section */}
       <div className="mb-40">
         <HeroSection></HeroSection>
+      </div>
+      {/*review marquee*/}
+      <div>
+       <ReviewMarqueeSection></ReviewMarqueeSection>
       </div>
 
     </div>

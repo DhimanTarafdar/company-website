@@ -4,6 +4,7 @@ import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/footer/Footer";
 
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -42,7 +43,7 @@ export default function RootLayout({ children }) {
           <main className="min-h-[100vh]">
             {children}
           </main>
-
+         
           {/* footer section */}
           <footer>
             <Footer></Footer>
