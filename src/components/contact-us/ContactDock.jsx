@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 import {
@@ -19,31 +18,19 @@ const DATA = {
       Whatsapp: {
         name: "Whatsapp",
         url: "https://wa.me/8801646198633",
+        tooltip: "Whatsapp এ মেসেজ করুন",
         icon: Icons.whatsapp,
       },
-      Email: {
-        name: "Send Email",
-        url: "mailto:munna.csehstu@gmail.com",
-        icon: Icons.email,
-      },
-      GitHub: {
-        name: "GitHub",
-        url: "https://github.com/maruf-git",
-        icon: Icons.github,
-      },
-      LinkedIn: {
-        name: "LinkedIn",
-        url: "https://www.linkedin.com/in/md-maruf-ur-rahman-munna/",
-        icon: Icons.linkedin,
-      },
-      Twitter: {
-        name: "Twitter",
-        url: "https://x.com/dhiman_cse22",
-        icon: Icons.twitter,
-      },
+      // Email: {
+      //   name: "Send Email",
+      //   url: "mailto:munna.csehstu@gmail.com",
+      //   tooltip: "Send me an Email",
+      //   icon: Icons.email,
+      // },
       Facebook: {
         name: "Facebook",
         url: "https://www.facebook.com/dhiman.tarafdar.2024",
+        tooltip: "Facebook এ মেসেজ করুন",
         icon: Icons.facebook,
       },
     },
@@ -59,8 +46,11 @@ export function ContactDock() {
             <DockIcon key={name}>
               <Tooltip>
                 <TooltipTrigger asChild>
-                  <Link
+                  <a
                     href={social.url}
+                    // Use target="_blank" only for non-mailto links
+                    target={social.url.startsWith("mailto:") ? "_self" : "_blank"}
+                    rel="noopener noreferrer"
                     aria-label={social.name}
                     className={cn(
                       buttonVariants({ variant: "ghost", size: "icon" }),
@@ -68,10 +58,11 @@ export function ContactDock() {
                     )}
                   >
                     <social.icon className="size-4" />
-                  </Link>
+                  </a>
                 </TooltipTrigger>
                 <TooltipContent>
-                  <p>{name}</p>
+                  {/* Correctly access the tooltip property from the social object */}
+                  <p>{social.tooltip}</p>
                 </TooltipContent>
               </Tooltip>
             </DockIcon>

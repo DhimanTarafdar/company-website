@@ -1,69 +1,55 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AnimatedShinyText } from "../ui/animated-shiny-text";
-import { HeroVideoDialog } from "../ui/hero-video-dialog";
+import { Plus } from "lucide-react";
+
 
 export default function HeroSection() {
     return (
-        <div className="max-w-screen-xl mx-auto flex flex-col justify-center items-center min-h-[70vh]">
-            {/* hero title section */}
-            <div className="mt-12 mb-8 text-center">
-                <h1 className="text-7xl font-bold text-primary">
-                    Transform Your Idea into
-                    <br />
-                    <span className="text-5xl font-semibold text-primary">
-                        Real World Applications
-                    </span>
+        <section className="max-w-screen-xl mx-auto flex flex-col justify-center items-center px-4 lg:px-0 mt-28 md:mt-36">
+            {/* Title + Description */}
+            <div className="flex flex-col justify-center items-center space-y-6 max-w-3xl text-center">
+                <h1 className="text-5xl sm:text-5xl lg:text-6xl font-semibold leading-tight">
+                    <AnimatedShinyText className="!text-foreground">
+                        আপনার ব্যবসার{" "}
+                        <span className="text-light-green">বিক্রয় বৃদ্ধির </span>
+                        জন্য স্মার্ট ওয়েবসাইট সমাধান
+                    </AnimatedShinyText>
                 </h1>
-            </div>
 
-            {/* hero circle and video section */}
-            <div className="relative flex flex-col justify-center items-center">
-                {/* hero circle section */}
-                <div className="relative w-[800px] h-[800px] flex justify-center items-center">
-                    {/* hero background circle  */}
-                    <Image
-                        src="/images/home-images/hero-circle.webp"
-                        alt="Hero background circle"
-                        fill
-                        className="object-contain opacity-90"
-                        priority
-                    />
-                    {/* explore our projects link */}
-                    <Link href="/contact-us" className="absolute top-[165px] hover:scale-110 transition-transform">
-                        <Button className="font-semibold cursor-pointer" variant="outline">
-                            <AnimatedShinyText className="!font-bold !text-lg">
+                <p className="text-xl text-muted-foreground">
+                    আমরা ব্যবসা ও ব্যক্তিগত প্রয়োজন অনুযায়ী কার্যকর ওয়েবসাইট তৈরি করি। আপনি
+                    নতুন উদ্যোক্তা হোন বা প্রতিষ্ঠিত প্রতিষ্ঠান, আমাদের সমাধান আপনার অনলাইন
+                    উপস্থিতিকে আরও শক্তিশালী করে তুলবে—ইন শা আল্লাহ।
+                </p>
+
+                {/* Buttons */}
+                <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6 mt-6">
+                    <Link href="/contact-us" className="cursor-pointer">
+                        <Button
+                            size="lg"
+                            className="bg-light-green hover:bg-light-green-hover text-lg w-full sm:w-auto cursor-pointer"
+                        >
+                            <Plus className="mr-2 h-5 w-5" />
+                            Start Project
+                        </Button>
+
+                    </Link>
+                    <Link href="/projects" className="w-full sm:w-auto">
+                        <Button
+                            size="lg"
+                            variant="outline"
+                            className="font-semibold w-full sm:w-auto"
+                        >
+                            <AnimatedShinyText className="!text-lg !text-light-green cursor-pointer">
                                 Explore Our Projects →
                             </AnimatedShinyText>
                         </Button>
                     </Link>
                 </div>
-
-                {/* hero video section */}
-                <div className="absolute top-[30%] w-[956px] h-[586px] overflow-hidden flex justify-center items-center">
-                    {/* video container background */}
-                    <div className="absolute inset-0">
-                        <Image
-                            src="/images/home-images/hero-video-container.png"
-                            alt="Hero background circle"
-                            fill
-                            className="object-contain"
-                            priority
-                        />
-                    </div>
-                    {/* video */}
-                    <div className="relative z-10  top-[0%] ">
-                        <HeroVideoDialog
-                            animationStyle="from-center"
-                            videoSrc="https://www.youtube.com/embed/D9N7qAyLofE?autoplay=1&modestbranding=1&rel=0"
-                            thumbnailAlt="" // so that it does not show any text if failed to load video
-                        />
-                    </div>
-                </div>
             </div>
-        </div>
+        </section>
     );
 }
