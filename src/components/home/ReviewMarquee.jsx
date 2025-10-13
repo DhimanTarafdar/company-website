@@ -2,35 +2,55 @@ import { cn } from "@/lib/utils";
 import { Marquee } from "@/components/ui/marquee";
 
 const reviews = [
-    {
-        name: "Ethan Cole",
+     {
+        name: "Wasif Kabir",
         body: "Exceptional service that truly transformed our business.",
-        img: "/images/review-person-images/Ethan_Cole.jpg",
+        img: "/images/review-person-images/Wasif_Kabir.jpg",
     },
     {
-        name: "Dhiman Tarafdar",
-        body: "Reliable, professional, and results-driven web solutions.",
-        img: "/images/review-person-images/Dhiman_Tarafdar.jpg",
-    },
-    {
-        name: "Don Pearson",
+        name: "Deloyar Hossain",
         body: "Innovative approach that exceeded our expectations.",
-        img: "/images/review-person-images/Don_Pearson.jpg",
+        img: "/images/review-person-images/Deloyar_Hossain.jpg",
     },
     {
-        name: "Md Maruf Ur Rahman",
-        body: "Trusted partner for sustainable digital growth.",
-        img: "/images/review-person-images/Md_Maruf_Ur_Rahman.jpg",
+        name: "MD. Rahul islam",
+        body: "Professional team with outstanding technical expertise.",
+        img: "/images/review-person-images/MD_Rahul_islam.jpg",
     },
     {
-        name: "Andre Porto",
-        body: "High-quality solutions with exceptional client support.",
-        img: "/images/review-person-images/Andre_Porto.jpg",
+        name: "kawser zakir",
+        body: "Delivered a world-class website within our timeline.",
+        img: "/images/review-person-images/kawser_zakir.jpg",
     },
     {
-        name: "Michael O'Brien",
-        body: "Consistently delivering outstanding web service results.",
-        img: "/images/review-person-images/Michael_O'Brien.jpg",
+        name: "Mostafizur Rahman Jewel",
+        body: "Reliable partner for all our digital transformation needs.",
+        img: "/images/review-person-images/Mostafizur_Rahman_Jewel.jpg",
+    },
+    {
+        name: "Md. Samiul Huda",
+        body: "High-quality work with excellent customer communication.",
+        img: "/images/review-person-images/Md_Samiul_Huda.jpg",
+    },
+    {
+        name: "Amrita Tarafdar",
+        body: "Their modern approach elevated our online presence significantly.",
+        img: "/images/review-person-images/Amrita_Tarafdar.jpg",
+    },
+    {
+        name: "Saleh Md Ahir Alam",
+        body: "Consistently delivering results that drive real business growth.",
+        img: "/images/review-person-images/Saleh_Md_Ahir_Alam.jpg",
+    },
+    {
+        name: "Amijeet Ghosh",
+        body: "Outstanding design quality and seamless project execution.",
+        img: "/images/review-person-images/Amijeet_Ghosh.jpg",
+    },
+    {
+        name: "Shahriar Alom Shakil",
+        body: "Trusted experts who understand client needs perfectly.",
+        img: "/images/review-person-images/Shahriar_Alom_Shakil.jpg",
     },
 ];
 
